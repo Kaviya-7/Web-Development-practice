@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap');
+body{
+       background-image: url("wd5backgroundphoto.png");
+       background-repeat: no-repeat;
+       background-size: cover;
+       background-position: center;
+}
+html, body{
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+.motto{
+    color: rgb(1, 60, 60);
+    font-size: 35px;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+
+    position: absolute;
+    top: 170px;
+    left: 400px;
+}
+.image{
+    position: absolute;
+    top: 450px;
+    left:0px;
+    width: 1280px;
+    height: 130px;
+}
+.ratings{
+    position: absolute;
+    top:450px;
+    left: 780px;
+    width: 220px;
+    height: 110px;
+}
+.downl{
+    color: black;
+    font-size: 35px;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: 80;
+    font-style: normal;
+    
+    position: absolute;
+    top:430px;
+    left: 85px;
+}
+.realdownl{
+    color: black;
+    font-size: 30px;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: 80;
+    font-style: normal;
+    
+    position: absolute;
+    top:480px;
+    left: 50px;
+}
+.reviews{
+    color: black;
+    font-size: 30px;
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: 80;
+    font-style: normal;
+    
+    position: absolute;
+    top:490px;
+    left: 830px;
+}

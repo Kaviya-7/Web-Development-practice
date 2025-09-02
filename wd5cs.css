@@ -1,0 +1,65 @@
+/*h3{
+    color:brown
+}
+p{
+    color: pink
+}
+ul{
+    color: green
+}*/
+.first{
+    color: hotpink
+}
+.second{
+    color: black
+}
+
+/*pairwise selector*/
+p,ul{
+    color: lawngreen
+}
+
+/*universal selector
+*{
+    color: hotpink
+    font-size: 10px
+}*/
+
+h1{
+    background-color: aqua;
+}
+
+body{
+    background-color: blueviolet;
+}
+
+h1{
+    border: 4px solid blue;
+}
+h1{
+    margin: 50px 100px;
+}
+h1{
+    padding: 50px 20px 35px 90px;
+}
+.cb{
+    color: pink;
+    background-color: yellow;
+    padding: 20px;
+    width: 800px;
+    height: 20px;
+    border: 5px solid pink;
+    box-sizing: content-box;
+}
+.bb{
+    color: rgb(219, 213, 152);
+    background-color: rgb(195, 224, 224);
+    padding: 20px;
+    width: 848px;
+    height: 68px;
+    border: 5px solid rgb(232, 213, 197);
+    box-sizing: border-box;
+}
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}

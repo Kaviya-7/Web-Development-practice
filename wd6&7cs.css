@@ -1,0 +1,22 @@
+:root{
+    --primary: #513d4c;
+    --secondary: #b17cb8;
+}
+h2{
+    color: var(--primary);
+    background-color: var(--secondary);
+}
+p{
+    color: var(--primary);
+    background-color: var(--secondary);
+}
+.content{
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.content h1{
+    background-color:burlywood;
+    margin: 20px;
+}
